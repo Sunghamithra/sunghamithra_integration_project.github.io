@@ -1,0 +1,1169 @@
+2024 07 30   13 03 08        Temperature = 20.99 *C
+2024 07 30   13 03 08        Pressure = 78351.18 Pa 
+2024 07 30   13 03 08        Approx altitude = 2116.95 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 20.99 *C 
+2024 07 30   13 03 08        Pressure = 78354.20 Pa 
+2024 07 30   13 03 08        Approx altitude = 2116.64 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 20.99 *C 
+2024 07 30   13 03 08        Pressure = 78360.91 Pa 
+2024 07 30   13 03 08        Approx altitude = 2115.95 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 21.00 *C 
+2024 07 30   13 03 08        Pressure = 78360.44 Pa 
+2024 07 30   13 03 08        Approx altitude = 2116.00 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 21.01 *C 
+2024 07 30   13 03 08        Pressure = 78360.85 Pa 
+2024 07 30   13 03 08        Approx altitude = 2115.96 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 21.00 *C 
+2024 07 30   13 03 08        Pressure = 78361.67 Pa 
+2024 07 30   13 03 08        Approx altitude = 2115.88 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 21.01 *C 
+2024 07 30   13 03 08        Pressure = 78362.46 Pa 
+2024 07 30   13 03 08        Approx altitude = 2115.80 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 21.01 *C 
+2024 07 30   13 03 08        Pressure = 78362.11 Pa 
+2024 07 30   13 03 08        Approx altitude = 2115.86 m 
+2024 07 30   13 03 08         
+2024 07 30   13 03 08        Temperature = 21.01 *C 
+2024 07 30   13 03 08        Pressure = 78359.71 Pa 
+2024 07 30   13 03 09        Approx altitude = 2116.08 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.01 *C 
+2024 07 30   13 03 09        Pressure = 78359.55 Pa 
+2024 07 30   13 03 09        Approx altitude = 2116.09 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.01 *C 
+2024 07 30   13 03 09        Pressure = 78364.83 Pa 
+2024 07 30   13 03 09        Approx altitude = 2115.55 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.01 *C 
+2024 07 30   13 03 09        Pressure = 78361.32 Pa 
+2024 07 30   13 03 09        Approx altitude = 2115.91 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.01 *C 
+2024 07 30   13 03 09        Pressure = 78357.47 Pa 
+2024 07 30   13 03 09        Approx altitude = 2116.31 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.02 *C 
+2024 07 30   13 03 09        Pressure = 78356.49 Pa 
+2024 07 30   13 03 09        Approx altitude = 2116.41 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.02 *C 
+2024 07 30   13 03 09        Pressure = 78359.53 Pa 
+2024 07 30   13 03 09        Approx altitude = 2116.10 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.02 *C 
+2024 07 30   13 03 09        Pressure = 78361.91 Pa 
+2024 07 30   13 03 09        Approx altitude = 2115.85 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.03 *C 
+2024 07 30   13 03 09        Pressure = 78359.64 Pa 
+2024 07 30   13 03 09        Approx altitude = 2116.08 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.03 *C 
+2024 07 30   13 03 09        Pressure = 78365.38 Pa 
+2024 07 30   13 03 09        Approx altitude = 2115.50 mTemperature = 21.11 *C 
+2024 07 30   13 03 09        Pressure = 78371.41 Pa 
+2024 07 30   13 03 09        Approx altitude = 2114.88 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.11 *C 
+2024 07 30   13 03 09        Pressure = 78369.50 Pa 
+2024 07 30   13 03 09        Approx altitude = 2115.07 m 
+2024 07 30   13 03 09         
+2024 07 30   13 03 09        Temperature = 21.11 *C 
+2024 07 30   13 03 09        Pressure = BMP280 test 
+2024 07 30   13 03 09        Temperature = 21.15 *C 
+2024 07 30   13 03 09        Pressure = 78362.89 Pa 
+2024 07 30   13 03 09        Approx altitude = 2115.75 m 
+2024 07 30   13 03 10         
+2024 07 30   13 03 11        Temperature = 21.16 *C 
+2024 07 30   13 03 11        Pressure = 78365.58 Pa 
+2024 07 30   13 03 11        Approx altitude = 2115.48 m 
+2024 07 30   13 03 11         
+2024 07 30   13 03 14        Temperature = 21.16 *C 
+2024 07 30   13 03 14        Pressure = 78365.62 Pa 
+2024 07 30   13 03 14        Approx altitude = 2115.47 m 
+2024 07 30   13 03 14         
+2024 07 30   13 03 17        Temperature = 21.16 *C 
+2024 07 30   13 03 17        Pressure = 78364.14 Pa 
+2024 07 30   13 03 17        Approx altitude = 2115.62 m 
+2024 07 30   13 03 17         
+2024 07 30   13 03 20        Temperature = 21.15 *C 
+2024 07 30   13 03 20        Pressure = 78365.64 Pa 
+2024 07 30   13 03 20        Approx altitude = 2115.47 m 
+2024 07 30   13 03 20         
+2024 07 30   13 03 23        Temperature = 21.15 *C 
+2024 07 30   13 03 23        Pressure = 78363.58 Pa 
+2024 07 30   13 03 23        Approx altitude = 2115.68 m 
+2024 07 30   13 03 23         
+2024 07 30   13 03 26        Temperature = 21.15 *C 
+2024 07 30   13 03 26        Pressure = 78360.07 Pa 
+2024 07 30   13 03 26        Approx altitude = 2116.04 m 
+2024 07 30   13 03 26         
+2024 07 30   13 03 29        Temperature = 21.15 *C 
+2024 07 30   13 03 29        Pressure = 78364.82 Pa 
+2024 07 30   13 03 29        Approx altitude = 2115.59 m 
+2024 07 30   13 03 29         
+2024 07 30   13 03 32        Temperature = 21.15 *C 
+2024 07 30   13 03 32        Pressure = 78368.03 Pa 
+2024 07 30   13 03 32        Approx altitude = 2115.22 m 
+2024 07 30   13 03 32         
+2024 07 30   13 03 35        Temperature = 21.15 *C 
+2024 07 30   13 03 35        Pressure = 78362.60 Pa 
+2024 07 30   13 03 35        Approx altitude = 2115.78 m 
+2024 07 30   13 03 35         
+2024 07 30   13 03 38        Temperature = 21.15 *C 
+2024 07 30   13 03 38        Pressure = 78367.06 Pa 
+2024 07 30   13 03 38        Approx altitude = 2115.33 m 
+2024 07 30   13 03 38         
+2024 07 30   13 03 41        Temperature = 21.17 *C 
+2024 07 30   13 03 41        Pressure = 78367.16 Pa 
+2024 07 30   13 03 41        Approx altitude = 2115.31 m 
+2024 07 30   13 03 41         
+2024 07 30   13 03 44        Temperature = 21.17 *C 
+2024 07 30   13 03 44        Pressure = 78366.83 Pa 
+2024 07 30   13 03 44        Approx altitude = 2115.35 m 
+2024 07 30   13 03 44         
+2024 07 30   13 03 47        Temperature = 21.17 *C 
+2024 07 30   13 03 47        Pressure = 78365.88 Pa 
+2024 07 30   13 03 47        Approx altitude = 2115.45 m 
+2024 07 30   13 03 47         
+2024 07 30   13 03 50        Temperature = 21.16 *C 
+2024 07 30   13 03 50        Pressure = 78366.85 Pa 
+2024 07 30   13 03 50        Approx altitude = 2115.35 m 
+2024 07 30   13 03 50         
+2024 07 30   13 03 53        Temperature = 21.16 *C 
+2024 07 30   13 03 53        Pressure = 78359.82 Pa 
+2024 07 30   13 03 53        Approx altitude = 2116.07 m 
+2024 07 30   13 03 53         
+2024 07 30   13 03 56        Temperature = 21.16 *C 
+2024 07 30   13 03 56        Pressure = 78365.30 Pa 
+2024 07 30   13 03 56        Approx altitude = 2115.50 m 
+2024 07 30   13 03 56         
+2024 07 30   13 03 59        Temperature = 21.15 *C 
+2024 07 30   13 03 59        Pressure = 78368.34 Pa 
+2024 07 30   13 03 59        Approx altitude = 2115.19 m 
+2024 07 30   13 03 59         
+2024 07 30   13 04 02        Temperature = 21.15 *C 
+2024 07 30   13 04 02        Pressure = 78365.32 Pa 
+2024 07 30   13 04 02        Approx altitude = 2115.50 m 
+2024 07 30   13 04 02         
+2024 07 30   13 04 05        Temperature = 21.15 *C 
+2024 07 30   13 04 05        Pressure = 78364.82 Pa 
+2024 07 30   13 04 05        Approx altitude = 2115.56 m 
+2024 07 30   13 04 05         
+2024 07 30   13 04 08        Temperature = 21.16 *C 
+2024 07 30   13 04 08        Pressure = 78363.53 Pa 
+2024 07 30   13 04 09        Approx altitude = 2115.68 m 
+2024 07 30   13 04 09         
+2024 07 30   13 04 11        Temperature = 21.15 *C 
+2024 07 30   13 04 11        Pressure = 78361.80 Pa 
+2024 07 30   13 04 11        Approx altitude = 2115.86 m 
+2024 07 30   13 04 11         
+2024 07 30   13 04 14        Temperature = 21.14 *C 
+2024 07 30   13 04 14        Pressure = 78360.08 Pa 
+2024 07 30   13 04 14        Approx altitude = 2116.04 m 
+2024 07 30   13 04 14         
+2024 07 30   13 04 17        Temperature = 21.14 *C 
+2024 07 30   13 04 18        Pressure = 78368.08 Pa 
+2024 07 30   13 04 18        Approx altitude = 2115.22 m 
+2024 07 30   13 04 18         
+2024 07 30   13 04 20        Temperature = 21.14 *C 
+2024 07 30   13 04 20        Pressure = 78372.88 Pa 
+2024 07 30   13 04 20        Approx altitude = 2114.73 m 
+2024 07 30   13 04 20         
+2024 07 30   13 04 23        Temperature = 21.14 *C 
+2024 07 30   13 04 23        Pressure = 78366.16 Pa 
+2024 07 30   13 04 23        Approx altitude = 2115.42 m 
+2024 07 30   13 04 23         
+2024 07 30   13 04 26        Temperature = 21.14 *C 
+2024 07 30   13 04 26        Pressure = 78365.21 Pa 
+2024 07 30   13 04 26        Approx altitude = 2115.52 m 
+2024 07 30   13 04 27         
+2024 07 30   13 04 29        Temperature = 21.14 *C 
+2024 07 30   13 04 29        Pressure = 78363.92 Pa 
+2024 07 30   13 04 29        Approx altitude = 2115.64 m 
+2024 07 30   13 04 30         
+2024 07 30   13 04 32        Temperature = 21.13 *C 
+2024 07 30   13 04 32        Pressure = 78363.80 Pa 
+2024 07 30   13 04 32        Approx altitude = 2115.66 m 
+2024 07 30   13 04 32         
+2024 07 30   13 04 35        Temperature = 21.13 *C 
+2024 07 30   13 04 35        Pressure = 78365.42 Pa 
+2024 07 30   13 04 35        Approx altitude = 2115.49 m 
+2024 07 30   13 04 35         
+2024 07 30   13 04 38        Temperature = 21.12 *C 
+2024 07 30   13 04 38        Pressure = 78364.16 Pa 
+2024 07 30   13 04 39        Approx altitude = 2115.62 m 
+2024 07 30   13 04 39         
+2024 07 30   13 04 41        Temperature = 21.12 *C 
+2024 07 30   13 04 41        Pressure = 78364.99 Pa 
+2024 07 30   13 04 42        Approx altitude = 2115.54 m 
+2024 07 30   13 04 42         
+2024 07 30   13 04 44        Temperature = 21.11 *C 
+2024 07 30   13 04 45        Pressure = 78360.10 Pa 
+2024 07 30   13 04 45        Approx altitude = 2116.04 m 
+2024 07 30   13 04 45         
+2024 07 30   13 04 47        Temperature = 21.12 *C 
+2024 07 30   13 04 47        Pressure = 78364.81 Pa 
+2024 07 30   13 04 48        Approx altitude = 2115.62 m 
+2024 07 30   13 04 48         
+2024 07 30   13 04 50        Temperature = 21.12 *C 
+2024 07 30   13 04 51        Pressure = 78367.22 Pa 
+2024 07 30   13 04 51        Approx altitude = 2115.31 m 
+2024 07 30   13 04 51         
+2024 07 30   13 04 54        Temperature = 21.11 *C 
+2024 07 30   13 04 54        Pressure = 78367.09 Pa 
+2024 07 30   13 04 54        Approx altitude = 2115.32 m 
+2024 07 30   13 04 54         
+2024 07 30   13 04 57        Temperature = 21.11 *C 
+2024 07 30   13 04 57        Pressure = 78366.78 Pa 
+2024 07 30   13 04 57        Approx altitude = 2115.35 m 
+2024 07 30   13 04 57         
+2024 07 30   13 05 00        Temperature = 21.11 *C 
+2024 07 30   13 05 00        Pressure = 78364.05 Pa 
+2024 07 30   13 05 00        Approx altitude = 2115.63 m 
+2024 07 30   13 05 00         
+2024 07 30   13 05 03        Temperature = 21.11 *C 
+2024 07 30   13 05 03        Pressure = 78364.10 Pa 
+2024 07 30   13 05 03        Approx altitude = 2115.66 m 
+2024 07 30   13 05 03         
+2024 07 30   13 05 06        Temperature = 21.11 *C 
+2024 07 30   13 05 06        Pressure = 78364.57 Pa 
+2024 07 30   13 05 06        Approx altitude = 2115.58 m 
+2024 07 30   13 05 06         
+2024 07 30   13 05 09        Temperature = 21.11 *C 
+2024 07 30   13 05 09        Pressure = 78361.83 Pa 
+2024 07 30   13 05 09        Approx altitude = 2115.86 m 
+2024 07 30   13 05 09         
+2024 07 30   13 05 12        Temperature = 21.11 *C 
+2024 07 30   13 05 12        Pressure = 78364.55 Pa 
+2024 07 30   13 05 12        Approx altitude = 2115.58 m 
+2024 07 30   13 05 12         
+2024 07 30   13 05 15        Temperature = 21.11 *C 
+2024 07 30   13 05 15        Pressure = 78360.85 Pa 
+2024 07 30   13 05 15        Approx altitude = 2115.96 m 
+2024 07 30   13 05 15         
+2024 07 30   13 05 18        Temperature = 21.11 *C 
+2024 07 30   13 05 18        Pressure = 78361.33 Pa 
+2024 07 30   13 05 18        Approx altitude = 2115.94 m 
+2024 07 30   13 05 18         
+2024 07 30   13 05 21        Temperature = 21.12 *C 
+2024 07 30   13 05 21        Pressure = 78363.86 Pa 
+2024 07 30   13 05 21        Approx altitude = 2115.65 m 
+2024 07 30   13 05 21         
+2024 07 30   13 05 24        Temperature = 21.11 *C 
+2024 07 30   13 05 24        Pressure = 78359.43 Pa 
+2024 07 30   13 05 24        Approx altitude = 2116.11 m 
+2024 07 30   13 05 24         
+2024 07 30   13 05 27        Temperature = 21.10 *C 
+2024 07 30   13 05 27        Pressure = 78362.38 Pa 
+2024 07 30   13 05 27        Approx altitude = 2115.80 m 
+2024 07 30   13 05 27         
+2024 07 30   13 05 30        Temperature = 21.09 *C 
+2024 07 30   13 05 30        Pressure = 78364.32 Pa 
+2024 07 30   13 05 30        Approx altitude = 2115.61 m 
+2024 07 30   13 05 30         
+2024 07 30   13 05 33        Temperature = 21.09 *C 
+2024 07 30   13 05 33        Pressure = 78366.60 Pa 
+2024 07 30   13 05 33        Approx altitude = 2115.42 m 
+2024 07 30   13 05 33         
+2024 07 30   13 05 36        Temperature = 21.08 *C 
+2024 07 30   13 05 36        Pressure = 78365.64 Pa 
+2024 07 30   13 05 36        Approx altitude = 2115.47 m 
+2024 07 30   13 05 36         
+2024 07 30   13 05 39        Temperature = 21.08 *C 
+2024 07 30   13 05 39        Pressure = 78363.24 Pa 
+2024 07 30   13 05 39        Approx altitude = 2115.72 m 
+2024 07 30   13 05 39         
+2024 07 30   13 05 42        Temperature = 21.08 *C 
+2024 07 30   13 05 42        Pressure = 78359.88 Pa 
+2024 07 30   13 05 42        Approx altitude = 2116.06 m 
+2024 07 30   13 05 42         
+2024 07 30   13 05 45        Temperature = 21.08 *C 
+2024 07 30   13 05 45        Pressure = 78365.33 Pa 
+2024 07 30   13 05 45        Approx altitude = 2115.50 m 
+2024 07 30   13 05 45         
+2024 07 30   13 05 48        Temperature = 21.08 *C 
+2024 07 30   13 05 48        Pressure = 78359.89 Pa 
+2024 07 30   13 05 48        Approx altitude = 2116.17 m 
+2024 07 30   13 05 48         
+2024 07 30   13 05 51        Temperature = 21.08 *C 
+2024 07 30   13 05 51        Pressure = 78365.17 Pa 
+2024 07 30   13 05 51        Approx altitude = 2115.52 m 
+2024 07 30   13 05 51         
+2024 07 30   13 05 54        Temperature = 21.08 *C 
+2024 07 30   13 05 54        Pressure = 78365.82 Pa 
+2024 07 30   13 05 54        Approx altitude = 2115.45 m 
+2024 07 30   13 05 54         
+2024 07 30   13 05 57        Temperature = 21.08 *C 
+2024 07 30   13 05 57        Pressure = 78365.96 Pa 
+2024 07 30   13 05 57        Approx altitude = 2115.44 m 
+2024 07 30   13 05 57         
+2024 07 30   13 06 00        Temperature = 21.08 *C 
+2024 07 30   13 06 00        Pressure = 78363.74 Pa 
+2024 07 30   13 06 00        Approx altitude = 2115.66 m 
+2024 07 30   13 06 00         
+2024 07 30   13 06 03        Temperature = 21.07 *C 
+2024 07 30   13 06 03        Pressure = 78363.41 Pa 
+2024 07 30   13 06 03        Approx altitude = 2115.49 m 
+2024 07 30   13 06 03         
+2024 07 30   13 06 06        Temperature = 21.07 *C 
+2024 07 30   13 06 06        Pressure = 78366.46 Pa 
+2024 07 30   13 06 06        Approx altitude = 2115.39 m 
+2024 07 30   13 06 06         
+2024 07 30   13 06 09        Temperature = 21.07 *C 
+2024 07 30   13 06 09        Pressure = 78363.25 Pa 
+2024 07 30   13 06 09        Approx altitude = 2115.71 m 
+2024 07 30   13 06 09         
+2024 07 30   13 06 12        Temperature = 21.07 *C 
+2024 07 30   13 06 12        Pressure = 78362.02 Pa 
+2024 07 30   13 06 12        Approx altitude = 2115.84 m 
+2024 07 30   13 06 12         
+2024 07 30   13 06 15        Temperature = 21.07 *C 
+2024 07 30   13 06 15        Pressure = 78361.38 Pa 
+2024 07 30   13 06 15        Approx altitude = 2115.91 m 
+2024 07 30   13 06 15         
+2024 07 30   13 06 18        Temperature = 21.07 *C 
+2024 07 30   13 06 18        Pressure = 78364.05 Pa 
+2024 07 30   13 06 18        Approx altitude = 2115.37 m 
+2024 07 30   13 06 18         
+2024 07 30   13 06 21        Temperature = 21.07 *C 
+2024 07 30   13 06 21        Pressure = 78362.66 Pa 
+2024 07 30   13 06 21        Approx altitude = 2115.77 m 
+2024 07 30   13 06 21         
+2024 07 30   13 06 24        Temperature = 21.06 *C 
+2024 07 30   13 06 24        Pressure = 78362.36 Pa 
+2024 07 30   13 06 24        Approx altitude = 2115.81 m 
+2024 07 30   13 06 24         
+2024 07 30   13 06 27        Temperature = 21.06 *C 
+2024 07 30   13 06 27        Pressure = 78368.94 Pa 
+2024 07 30   13 06 27        Approx altitude = 2115.13 m 
+2024 07 30   13 06 27         
+2024 07 30   13 06 30        Temperature = 21.05 *C 
+2024 07 30   13 06 30        Pressure = 78362.72 Pa 
+2024 07 30   13 06 30        Approx altitude = 2115.77 m 
+2024 07 30   13 06 30         
+2024 07 30   13 06 33        Temperature = 21.05 *C 
+2024 07 30   13 06 33        Pressure = 78359.52 Pa 
+2024 07 30   13 06 33        Approx altitude = 2116.10 m 
+2024 07 30   13 06 33         
+2024 07 30   13 06 36        Temperature = 21.05 *C 
+2024 07 30   13 06 36        Pressure = 78361.92 Pa 
+2024 07 30   13 06 36        Approx altitude = 2115.85 m 
+2024 07 30   13 06 36         
+2024 07 30   13 06 39        Temperature = 21.04 *C 
+2024 07 30   13 06 39        Pressure = 78360.04 Pa 
+2024 07 30   13 06 39        Approx altitude = 2116.04 m 
+2024 07 30   13 06 39         
+2024 07 30   13 06 42        Temperature = 21.04 *C 
+2024 07 30   13 06 42        Pressure = 78359.42 Pa 
+2024 07 30   13 06 42        Approx altitude = 2116.11 m 
+2024 07 30   13 06 42         
+2024 07 30   13 06 45        Temperature = 21.05 *C 
+2024 07 30   13 06 45        Pressure = 78365.64 Pa 
+2024 07 30   13 06 45        Approx altitude = 2115.47 m 
+2024 07 30   13 06 45         
+2024 07 30   13 06 48        Temperature = 21.05 *C 
+2024 07 30   13 06 48        Pressure = 78361.28 Pa 
+2024 07 30   13 06 48        Approx altitude = 2115.92 m 
+2024 07 30   13 06 48         
+2024 07 30   13 06 51        Temperature = 21.05 *C 
+2024 07 30   13 06 51        Pressure = 78362.10 Pa 
+2024 07 30   13 06 51        Approx altitude = 2115.83 m 
+2024 07 30   13 06 51         
+2024 07 30   13 06 54        Temperature = 21.05 *C 
+2024 07 30   13 06 55        Pressure = 78366.60 Pa 
+2024 07 30   13 06 55        Approx altitude = 2115.37 m 
+2024 07 30   13 06 55         
+2024 07 30   13 06 57        Temperature = 21.05 *C 
+2024 07 30   13 06 57        Pressure = 78360.21 Pa 
+2024 07 30   13 06 57        Approx altitude = 2116.03 m 
+2024 07 30   13 06 57         
+2024 07 30   13 07 00        Temperature = 21.04 *C 
+2024 07 30   13 07 00        Pressure = 78362.92 Pa 
+2024 07 30   13 07 00        Approx altitude = 2115.75 m 
+2024 07 30   13 07 00         
+2024 07 30   13 07 03        Temperature = 21.04 *C 
+2024 07 30   13 07 03        Pressure = 78362.94 Pa 
+2024 07 30   13 07 03        Approx altitude = 2115.66 m 
+2024 07 30   13 07 03         
+2024 07 30   13 07 06        Temperature = 21.04 *C 
+2024 07 30   13 07 06        Pressure = 78360.86 Pa 
+2024 07 30   13 07 06        Approx altitude = 2115.96 m 
+2024 07 30   13 07 06         
+2024 07 30   13 07 09        Temperature = 21.05 *C 
+2024 07 30   13 07 09        Pressure = 78362.74 Pa 
+2024 07 30   13 07 09        Approx altitude = 2115.77 m 
+2024 07 30   13 07 09         
+2024 07 30   13 48 35        Temperature = 21.04 *C 
+2024 07 30   13 48 35        Pressure = 78367.39 Pa 
+2024 07 30   13 48 35        Approx altitude = 2115.29 m 
+2024 07 30   13 48 35         
+2024 07 30   13 48 36        Temperature = 21.03 *C 
+2024 07 30   13 48 36        Pressure = 78362.64 Pa 
+2024 07 30   13 48 36        Approx altitude = 2115.78 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.03 *C 
+2024 07 30   13 48 36        Pressure = 78367.80 Pa 
+2024 07 30   13 48 36        Approx altitude = 2115.79 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.02 *C 
+2024 07 30   13 48 36        Pressure = 78366.39 Pa 
+2024 07 30   13 48 36        Approx altitude = 2115.39 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.02 *C 
+2024 07 30   13 48 36        Pressure = 78362.71 Pa 
+2024 07 30   13 48 36        Approx altitude = 2115.77 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.02 *C 
+2024 07 30   13 48 36        Pressure = 78364.64 Pa 
+2024 07 30   13 48 36        Approx altitude = 2115.57 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.01 *C 
+2024 07 30   13 48 36        Pressure = 78364.19 Pa 
+2024 07 30   13 48 36        Approx altitude = 2115.62 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.01 *C 
+2024 07 30   13 48 36        Pressure = 78363.57 Pa 
+2024 07 30   13 48 36        Approx altitude = 2116.04 m 
+2024 07 30   13 48 36         
+2024 07 30   13 48 36        Temperature = 21.00 *C 
+2024 07 30   13 48 36        Pressure = 78364.87 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.55 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.01 *C 
+2024 07 30   13 48 37        Pressure = 78364.69 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.57 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.01 *C 
+2024 07 30   13 48 37        Pressure = 78367.89 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.24 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.01 *C 
+2024 07 30   13 48 37        Pressure = 78363.87 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.65 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.01 *C 
+2024 07 30   13 48 37        Pressure = 78362.91 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.49 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.01 *C 
+2024 07 30   13 48 37        Pressure = 78364.99 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.54 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.01 *C 
+2024 07 30   13 48 37        Pressure = 78359.25 Pa 
+2024 07 30   13 48 37        Approx altitude = 2116.12 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.02 *C 
+2024 07 30   13 48 37        Pressure = 78362.73 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.77 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.02 *C 
+2024 07 30   13 48 37        Pressure = 78362.41 Pa 
+2024 07 30   13 48 37        Approx altitude = 2115.80 m 
+2024 07 30   13 48 37         
+2024 07 30   13 48 37        Temperature = 21.02 *C 
+2024 07 30   13 48 37        Pressure = 78361.13 Pa 
+2024 07 30   13 48 37        Approx altitude = 2116.11 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 38        Pressure = 78363.53 Pa 
+2024 07 30   13 48 38        Approx altitude = 2115.69 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 38        Pressure = 78364.49 Pa 
+2024 07 30   13 48 38        Approx altitude = 2115.59 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.01 *C 
+2024 07 30   13 48 38        Pressure = 78362.59 Pa 
+2024 07 30   13 48 38        Approx altitude = 2115.78 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 38        Pressure = 78359.69 Pa 
+2024 07 30   13 48 38        Approx altitude = 2116.08 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 38        Pressure = 78360.82 Pa 
+2024 07 30   13 48 38        Approx altitude = 2116.05 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.01 *C 
+2024 07 30   13 48 38        Pressure = 78361.47 Pa 
+2024 07 30   13 48 38        Approx altitude = 2115.90 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 38        Pressure = 78360.33 Pa 
+2024 07 30   13 48 38        Approx altitude = 2116.01 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 38        Pressure = 78355.19 Pa 
+2024 07 30   13 48 38        Approx altitude = 2116.54 m 
+2024 07 30   13 48 38         
+2024 07 30   13 48 38        Temperature = 21.02 *C 
+2024 07 30   13 48 39        Pressure = 78357.93 Pa 
+2024 07 30   13 48 39        Approx altitude = 2116.26 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.02 *C 
+2024 07 30   13 48 39        Pressure = 78358.39 Pa 
+2024 07 30   13 48 39        Approx altitude = 2116.10 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.02 *C 
+2024 07 30   13 48 39        Pressure = 78360.32 Pa 
+2024 07 30   13 48 39        Approx altitude = 2116.01 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.02 *C 
+2024 07 30   13 48 39        Pressure = 78361.27 Pa 
+2024 07 30   13 48 39        Approx altitude = 2115.92 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.02 *C 
+2024 07 30   13 48 39        Pressure = 78358.41 Pa 
+2024 07 30   13 48 39        Approx altitude = 2116.21 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.01 *C 
+2024 07 30   13 48 39        Pressure = 78360.67 Pa 
+2024 07 30   13 48 39        Approx altitude = 2115.98 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.01 *C 
+2024 07 30   13 48 39        Pressure = 78362.42 Pa 
+2024 07 30   13 48 39        Approx altitude = 2116.14 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.01 *C 
+2024 07 30   13 48 39        Pressure = 78362.13 Pa 
+2024 07 30   13 48 39        Approx altitude = 2115.83 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.00 *C 
+2024 07 30   13 48 39        Pressure = 78362.17 Pa 
+2024 07 30   13 48 39        Approx altitude = 2115.82 m 
+2024 07 30   13 48 39         
+2024 07 30   13 48 39        Temperature = 21.00 *C 
+2024 07 30   13 48 39        Pressure = 78358.50 Pa 
+2024 07 30   13 48 40        Approx altitude = 2116.20 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 21.01 *C 
+2024 07 30   13 48 40        Pressure = 78361.64 Pa 
+2024 07 30   13 48 40        Approx altitude = 2115.88 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 21.00 *C 
+2024 07 30   13 48 40        Pressure = 78359.91 Pa 
+2024 07 30   13 48 40        Approx altitude = 2116.06 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 21.00 *C 
+2024 07 30   13 48 40        Pressure = 78363.00 Pa 
+2024 07 30   13 48 40        Approx altitude = 2115.74 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 20.99 *C 
+2024 07 30   13 48 40        Pressure = 78360.94 Pa 
+2024 07 30   13 48 40        Approx altitude = 2115.95 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 20.99 *C 
+2024 07 30   13 48 40        Pressure = 78360.64 Pa 
+2024 07 30   13 48 40        Approx altitude = 2115.98 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 20.99 *C 
+2024 07 30   13 48 40        Pressure = 78365.73 Pa 
+2024 07 30   13 48 40        Approx altitude = 2115.46 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 20.99 *C 
+2024 07 30   13 48 40        Pressure = 78360.32 Pa 
+2024 07 30   13 48 40        Approx altitude = 2116.01 m 
+2024 07 30   13 48 40         
+2024 07 30   13 48 40        Temperature = 20.99 *C 
+2024 07 30   13 48 40        Pressure = 78358.53 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.20 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 21.00 *C 
+2024 07 30   13 48 41        Pressure = 78364.43 Pa 
+2024 07 30   13 48 41        Approx altitude = 2115.59 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.99 *C 
+2024 07 30   13 48 41        Pressure = 78362.85 Pa 
+2024 07 30   13 48 41        Approx altitude = 2115.76 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.99 *C 
+2024 07 30   13 48 41        Pressure = 78363.82 Pa 
+2024 07 30   13 48 41        Approx altitude = 2115.66 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.99 *C 
+2024 07 30   13 48 41        Pressure = 78358.86 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.36 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.98 *C 
+2024 07 30   13 48 41        Pressure = 78357.80 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.27 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.98 *C 
+2024 07 30   13 48 41        Pressure = 78353.50 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.71 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.98 *C 
+2024 07 30   13 48 41        Pressure = 78359.88 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.06 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.98 *C 
+2024 07 30   13 48 41        Pressure = 78357.94 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.26 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 41        Temperature = 20.99 *C 
+2024 07 30   13 48 41        Pressure = 78357.92 Pa 
+2024 07 30   13 48 41        Approx altitude = 2116.56 m 
+2024 07 30   13 48 41         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78360.44 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.00 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78359.50 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.10 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78355.36 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.52 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78360.29 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.02 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78358.39 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.21 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78356.14 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.45 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 20.99 *C 
+2024 07 30   13 48 42        Pressure = 78353.10 Pa 
+2024 07 30   13 48 42        Approx altitude = 2116.75 m 
+2024 07 30   13 48 42         
+2024 07 30   13 48 42        Temperature = 21.00 *C 
+2024 07 30   13 57 25        Pressure = 78357.38 Pa 
+2024 07 30   13 57 25        Approx altitude = 2116.32 m 
+2024 07 30   13 57 25         
+2024 07 30   13 57 25        Temperature = 21.00 *C 
+2024 07 30   13 57 25        Pressure = 78362.33 Pa 
+2024 07 30   13 57 25        Approx altitude = 2115.81 m 
+2024 07 30   13 57 25         
+2024 07 30   13 57 25        Temperature = 20.99 *C 
+2024 07 30   13 57 25        Pressure = 78366.69 Pa 
+2024 07 30   13 57 25        Approx altitude = 2115.36 m 
+2024 07 30   13 57 25         
+2024 07 30   13 57 25        Temperature = 20.99 *C 
+2024 07 30   13 57 25        Pressure = 78360.96 Pa 
+2024 07 30   13 57 25        Approx altitude = 2115.95 m 
+2024 07 30   13 57 25         
+2024 07 30   13 57 25        Temperature = 20.99 *C 
+2024 07 30   13 57 25        Pressure = 78360.80 Pa 
+2024 07 30   13 57 25        Approx altitude = 2115.96 m 
+2024 07 30   13 57 25         
+2024 07 30   13 57 26        Temperature = 20.98 *C 
+2024 07 30   13 57 26        Pressure = 78361.61 Pa 
+2024 07 30   13 57 26        Approx altitude = 2115.88 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.99 *C 
+2024 07 30   13 57 26        Pressure = 78361.60 Pa 
+2024 07 30   13 57 26        Approx altitude = 2115.88 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.98 *C 
+2024 07 30   13 57 26        Pressure = 78358.89 Pa 
+2024 07 30   13 57 26        Approx altitude = 2116.16 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.98 *C 
+2024 07 30   13 57 26        Pressure = 78360.67 Pa 
+2024 07 30   13 57 26        Approx altitude = 2115.98 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.97 *C 
+2024 07 30   13 57 26        Pressure = 78360.40 Pa 
+2024 07 30   13 57 26        Approx altitude = 2116.01 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.97 *C 
+2024 07 30   13 57 26        Pressure = 78358.64 Pa 
+2024 07 30   13 57 26        Approx altitude = 2116.19 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.97 *C 
+2024 07 30   13 57 26        Pressure = 78359.74 Pa 
+2024 07 30   13 57 26        Approx altitude = 2116.08 m 
+2024 07 30   13 57 26         
+2024 07 30   13 57 26        Temperature = 20.97 *C 
+2024 07 30   13 57 27        Pressure = 78363.74 Pa 
+2024 07 30   13 57 27        Approx altitude = 2115.66 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.97 *C 
+2024 07 30   13 57 27        Pressure = 78355.77 Pa 
+2024 07 30   13 57 27        Approx altitude = 2116.48 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.97 *C 
+2024 07 30   13 57 27        Pressure = 78359.44 Pa 
+2024 07 30   13 57 27        Approx altitude = 2116.10 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.97 *C 
+2024 07 30   13 57 27        Pressure = 78359.46 Pa 
+2024 07 30   13 57 27        Approx altitude = 2116.10 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.96 *C 
+2024 07 30   13 57 27        Pressure = 78361.07 Pa 
+2024 07 30   13 57 27        Approx altitude = 2115.94 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.97 *C 
+2024 07 30   13 57 27        Pressure = 78362.02 Pa 
+2024 07 30   13 57 27        Approx altitude = 2115.84 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.97 *C 
+2024 07 30   13 57 27        Pressure = 78365.03 Pa 
+2024 07 30   13 57 27        Approx altitude = 2115.53 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.96 *C 
+2024 07 30   13 57 27        Pressure = 78362.66 Pa 
+2024 07 30   13 57 27        Approx altitude = 2115.77 m 
+2024 07 30   13 57 27         
+2024 07 30   13 57 27        Temperature = 20.96 *C 
+2024 07 30   13 57 28        Pressure = 78364.14 Pa 
+2024 07 30   13 57 28        Approx altitude = 2115.62 m 
+2024 07 30   13 57 28         
+2024 07 30   13 57 28        Temperature = 20.96 *C 
+2024 07 30   13 57 28        Pressure = 78363.32 Pa 
+2024 07 30   13 57 28        Approx altitude = 2115.71 m 
+2024 07 30   13 57 28         
+2024 07 30   13 57 28        Temperature = 20.96 *C 
+2024 07 30   13 57 28        Pressure = 78362.84 Pa 
+2024 07 30   13 57 28        Approx altitude = 2115.76 m 
+2024 07 30   13 57 28         
+2024 07 30   13 57 28        Temperature = 20.96 *C 
+2024 07 30   13 57 28        Pressure = 78364.46 Pa 
+2024 07 30   13 57 28        Approx altitude = 2115.59 m 
+2024 07 30   13 57 28         
+2024 07 30   13 57 28        Temperature = 20.95 *C 
+2024 07 30   13 57 28        Pressure = 78361.60 Pa 
+2024 07 30   13 57 28        Approx altitude = 2115.88 m 
+2024 07 30   13 57 28         
+2024 07 30   13 57 28        Temperature = 20.95 *C 
+2024 07 30   13 57 28        Pressure = 78361.92 Pa 
+2024 07 30   13 57 28        Approx altitude = 2115.85 m 
+2024 07 30   13 57 28         
+2024 07 30   13 57 28        Temperature = 20.94 *C 
+2024 07 30   13 57 28        Pressure = 78358.47 Pa 
+2024 07 30   13 57 28        Approx altitude = 2116.20 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.94 *C 
+2024 07 30   13 57 29        Pressure = 78358.92 Pa 
+2024 07 30   13 57 29        Approx altitude = 2116.16 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.94 *C 
+2024 07 30   13 57 29        Pressure = 78359.25 Pa 
+2024 07 30   13 57 29        Approx altitude = 2116.13 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.95 *C 
+2024 07 30   13 57 29        Pressure = 78363.22 Pa 
+2024 07 30   13 57 29        Approx altitude = 2115.72 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.95 *C 
+2024 07 30   13 57 29        Pressure = 78357.13 Pa 
+2024 07 30   13 57 29        Approx altitude = 2116.34 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.96 *C 
+2024 07 30   13 57 29        Pressure = 78361.26 Pa 
+2024 07 30   13 57 29        Approx altitude = 2115.92 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.95 *C 
+2024 07 30   13 57 29        Pressure = 78359.36 Pa 
+2024 07 30   13 57 29        Approx altitude = 2116.11 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.95 *C 
+2024 07 30   13 57 29        Pressure = 78359.22 Pa 
+2024 07 30   13 57 29        Approx altitude = 2116.13 m 
+2024 07 30   13 57 29         
+2024 07 30   13 57 29        Temperature = 20.95 *C 
+2024 07 30   13 57 29        Pressure = 78360.50 Pa 
+2024 07 30   13 57 29        Approx altitude = 2116.00 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.95 *C 
+2024 07 30   13 57 30        Pressure = 78359.53 Pa 
+2024 07 30   13 57 30        Approx altitude = 2116.10 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.96 *C 
+2024 07 30   13 57 30        Pressure = 78362.86 Pa 
+2024 07 30   13 57 30        Approx altitude = 2115.75 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.96 *C 
+2024 07 30   13 57 30        Pressure = 78361.58 Pa 
+2024 07 30   13 57 30        Approx altitude = 2115.89 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.96 *C 
+2024 07 30   13 57 30        Pressure = 78358.21 Pa 
+2024 07 30   13 57 30        Approx altitude = 2116.23 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.97 *C 
+2024 07 30   13 57 30        Pressure = 78361.22 Pa 
+2024 07 30   13 57 30        Approx altitude = 2115.92 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.97 *C 
+2024 07 30   13 57 30        Pressure = 78365.83 Pa 
+2024 07 30   13 57 30        Approx altitude = 2115.45 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.97 *C 
+2024 07 30   13 57 30        Pressure = 78363.60 Pa 
+2024 07 30   13 57 30        Approx altitude = 2115.68 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 30        Temperature = 20.96 *C 
+2024 07 30   13 57 30        Pressure = 78360.26 Pa 
+2024 07 30   13 57 30        Approx altitude = 2116.02 m 
+2024 07 30   13 57 30         
+2024 07 30   13 57 31        Temperature = 20.97 *C 
+2024 07 30   13 57 31        Pressure = 78361.22 Pa 
+2024 07 30   13 57 31        Approx altitude = 2115.92 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.96 *C 
+2024 07 30   13 57 31        Pressure = 78363.61 Pa 
+2024 07 30   13 57 31        Approx altitude = 2115.68 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78358.41 Pa 
+2024 07 30   13 57 31        Approx altitude = 2116.21 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78362.90 Pa 
+2024 07 30   13 57 31        Approx altitude = 2115.75 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78359.22 Pa 
+2024 07 30   13 57 31        Approx altitude = 2116.13 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78361.46 Pa 
+2024 07 30   13 57 31        Approx altitude = 2115.90 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78363.03 Pa 
+2024 07 30   13 57 31        Approx altitude = 2115.74 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78359.85 Pa 
+2024 07 30   13 57 31        Approx altitude = 2116.06 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 31        Temperature = 20.95 *C 
+2024 07 30   13 57 31        Pressure = 78361.92 Pa 
+2024 07 30   13 57 31        Approx altitude = 2115.85 m 
+2024 07 30   13 57 31         
+2024 07 30   13 57 32        Temperature = 20.96 *C 
+2024 07 30   13 57 32        Pressure = 78360.46 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.00 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.96 *C 
+2024 07 30   13 57 32        Pressure = 78362.71 Pa 
+2024 07 30   13 57 32        Approx altitude = 2115.77 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.96 *C 
+2024 07 30   13 57 32        Pressure = 78365.10 Pa 
+2024 07 30   13 57 32        Approx altitude = 2115.53 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.96 *C 
+2024 07 30   13 57 32        Pressure = 78356.95 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.36 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.96 *C 
+2024 07 30   13 57 32        Pressure = 78356.47 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.41 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.96 *C 
+2024 07 30   13 57 32        Pressure = 78355.83 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.47 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.95 *C 
+2024 07 30   13 57 32        Pressure = 78360.49 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.00 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.95 *C 
+2024 07 30   13 57 32        Pressure = 78359.36 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.33 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 32        Temperature = 20.94 *C 
+2024 07 30   13 57 32        Pressure = 78358.77 Pa 
+2024 07 30   13 57 32        Approx altitude = 2116.17 m 
+2024 07 30   13 57 32         
+2024 07 30   13 57 33        Temperature = 20.94 *C 
+2024 07 30   13 57 33        Pressure = 78360.36 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.01 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 33        Pressure = 78360.66 Pa 
+2024 07 30   13 57 33        Approx altitude = 2115.98 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 33        Pressure = 78359.39 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.11 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.96 *C 
+2024 07 30   13 57 33        Pressure = 78354.39 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.65 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 33        Pressure = 78360.16 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.03 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 33        Pressure = 78359.21 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.13 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.94 *C 
+2024 07 30   13 57 33        Pressure = 78359.59 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.09 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.94 *C 
+2024 07 30   13 57 33        Pressure = 78360.09 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.04 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.94 *C 
+2024 07 30   13 57 33        Pressure = 78359.57 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.09 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 33        Pressure = 78357.47 Pa 
+2024 07 30   13 57 33        Approx altitude = 2116.31 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 33        Pressure = 78362.08 Pa 
+2024 07 30   13 57 33        Approx altitude = 2115.84 m 
+2024 07 30   13 57 33         
+2024 07 30   13 57 33        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78361.13 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.93 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78359.07 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.14 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78355.55 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.50 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.94 *C 
+2024 07 30   13 57 34        Pressure = 78354.28 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.63 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.94 *C 
+2024 07 30   13 57 34        Pressure = 78352.85 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.78 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78359.07 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.14 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78357.14 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.34 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.94 *C 
+2024 07 30   13 57 34        Pressure = 78355.57 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.50 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78359.86 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.06 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78361.76 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.87 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78358.72 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.18 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78360.16 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.03 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.96 *C 
+2024 07 30   13 57 34        Pressure = 78360.30 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.02 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.96 *C 
+2024 07 30   13 57 34        Pressure = 78359.82 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.06 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78358.09 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.24 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78359.04 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.15 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78360.00 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.05 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.96 *C 
+2024 07 30   13 57 34        Pressure = 78361.58 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.89 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.96 *C 
+2024 07 30   13 57 34        Pressure = 78362.71 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.77 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.96 *C 
+2024 07 30   13 57 34        Pressure = 78361.58 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.89 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78355.21 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.54 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78359.36 Pa 
+2024 07 30   13 57 34        Approx altitude = 2116.11 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78362.24 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.82 m 
+2024 07 30   13 57 34         
+2024 07 30   13 57 34        Temperature = 20.95 *C 
+2024 07 30   13 57 34        Pressure = 78367.07 Pa 
+2024 07 30   13 57 34        Approx altitude = 2115.32 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.95 *C 
+2024 07 30   13 57 35        Pressure = 78360.96 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.95 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.95 *C 
+2024 07 30   13 57 35        Pressure = 78358.42 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.21 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.95 *C 
+2024 07 30   13 57 35        Pressure = 78355.55 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.50 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.94 *C 
+2024 07 30   13 57 35        Pressure = 78361.64 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.88 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.94 *C 
+2024 07 30   13 57 35        Pressure = 78361.49 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.90 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.95 *C 
+2024 07 30   13 57 35        Pressure = 78360.83 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.06 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.95 *C 
+2024 07 30   13 57 35        Pressure = 78356.49 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.41 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.96 *C 
+2024 07 30   13 57 35        Pressure = 78356.14 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.44 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.96 *C 
+2024 07 30   13 57 35        Pressure = 78357.41 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.31 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.97 *C 
+2024 07 30   13 57 35        Pressure = 78364.58 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.58 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.97 *C 
+2024 07 30   13 57 35        Pressure = 78362.80 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.76 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.97 *C 
+2024 07 30   13 57 35        Pressure = 78363.12 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.73 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.96 *C 
+2024 07 30   13 57 35        Pressure = 78362.98 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.74 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.96 *C 
+2024 07 30   13 57 35        Pressure = 78361.38 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.91 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.96 *C 
+2024 07 30   13 57 35        Pressure = 78362.82 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.76 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.97 *C 
+2024 07 30   13 57 35        Pressure = 78360.40 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.01 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.97 *C 
+2024 07 30   13 57 35        Pressure = 78360.08 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.04 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.98 *C 
+2024 07 30   13 57 35        Pressure = 78359.88 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.06 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.99 *C 
+2024 07 30   13 57 35        Pressure = 78361.11 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.94 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.99 *C 
+2024 07 30   13 57 35        Pressure = 78359.20 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.13 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.99 *C 
+2024 07 30   13 57 35        Pressure = 78358.70 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.18 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.99 *C 
+2024 07 30   13 57 35        Pressure = 78360.78 Pa 
+2024 07 30   13 57 35        Approx altitude = 2115.97 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 21.00 *C 
+2024 07 30   13 57 35        Pressure = 78359.16 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.18 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 20.99 *C 
+2024 07 30   13 57 35        Pressure = 78359.16 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.13 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 21.00 *C 
+2024 07 30   13 57 35        Pressure = 78358.67 Pa 
+2024 07 30   13 57 35        Approx altitude = 2116.18 m 
+2024 07 30   13 57 35         
+2024 07 30   13 57 35        Temperature = 21.00 *C 
+2024 07 30   13 57 35        Pressure = 78358.3Temperature = 20.96 *C 
+2024 07 30   13 57 35        Pressure = 78319.17 Pa 
+2024 07 30   13 57 35        Approx altitude = 2120.23 m 
+2024 07 30   13 57 36         
+2024 07 30   13 57 36        Temperature = 20.94 *C 
+2024 07 30   13 57 36        Pressure = 78314.64 Pa 
+2024 07 30   13 57 36        Approx altitude = 2120.70 m 
+2024 07 30   13 57 36         
+2024 07 30   13 57 36        Temperature = 20.96 *C 
+2024 07 30   13 57 36        Pressure = 78316.17 Pa 
+2024 07 30   13 57 36        Approx altitude = 2120.54 m 
+2024 07 30   13 57 36         
+2024 07 30   13 57 36        Temperature = 20.99 *C 
+2024 07 30   13 57 36        Pressure = 78320.99 Pa 
+2024 07 30   13 57 36        Approx altitude = 2120.05 m 
+2024 07 30   13 57 36         
+2024 07 30   13 57 36        Temperature = 21.00 *C 
+2024 07 30   13 57 36        Pressure = 78319.64 Pa 
+2024 07 30   13 57 36        Approx altitude = 2120.19 m 
+2024 07 30   13 57 36         
+2024 07 30   13 57 37        Temperature = 21.01 *C 
+2024 07 30   13 57 37        Pressure = 78315.91 Pa 
+2024 07 30   13 57 37        Approx altitude = 2120.57 m 
+2024 07 30   13 57 37         
+2024 07 30   13 57 40        Temperature = 21.03 *C 
+2024 07 30   13 57 40        Pressure = 78320.13 Pa 
+2024 07 30   13 57 40        Approx altitude = 2120.14 m 
+2024 07 30   13 57 40         
+2024 07 30   13 57 43        Temperature = 21.04 *C 
+2024 07 30   13 57 43        Pressure = 78313.72 Pa 
+2024 07 30   13 57 43        Approx altitude = 2120.79 m 
+2024 07 30   13 57 43         
+2024 07 30   13 57 46        Temperature = 21.05 *C 
+2024 07 30   13 57 46        Pressure = 78315.43 Pa 
+2024 07 30   13 57 46        Approx altitude = 2120.62 m 
+2024 07 30   13 57 46         
+2024 07 30   13 57 49        Temperature = 21.06 *C 
+2024 07 30   13 57 49        Pressure = 78318.07 Pa 
+2024 07 30   13 57 49        Approx altitude = 2120.35 m 
+2024 07 30   13 57 49         
